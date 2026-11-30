@@ -1,45 +1,56 @@
 {
   "schema": 1,
   "latest": {
-    "version": "1.3.0",
-    "build": 5,
-    "released": "2026-11-27T10:58:52Z",
+    "version": "1.4.0",
+    "build": 6,
+    "released": "2026-11-30T18:39:19Z",
     "changelog_fa": [
-      "خوش‌آمدگویی گام‌به‌گام برای نصب تازه: نام، عکس، ظاهر، حساب اول و قفل",
-      "نام و عکس پروفایل محلی؛ قابل ویرایش از تنظیمات و همراه پشتیبان",
-      "سلام و احوال‌پرسی بر اساس ساعت روز، با نام خودت",
-      "نصب‌های موجود بعد از به‌روزرسانی بدون خوش‌آمدگویی باز می‌شوند",
-      "پشتیبان نسخه ۸ شامل پروفایل است و پشتیبان‌های قدیمی هم بازیابی می‌شوند"
+      "- زبان انگلیسی در کنار فارسی؛ تغییر زبان از تنظیمات یا صفحه‌ی خوش‌آمدگویی، بدون ری‌استارت",
+      "- چیدمان و نمودارها در انگلیسی از چپ به راست می‌شوند؛ اعداد و صفحه‌کلید محاسبه مثل قبل",
+      "- ارقام، تاریخ شمسی با نام ماه‌های انگلیسی و «مبلغ به حروف» انگلیسی",
+      "- نام‌های انگلیسی بانک‌ها و دسته‌های پیش‌فرض؛ دسته‌های تغییرنکرده در هر زبان به‌روز نمایش داده می‌شوند",
+      "- سه قلم لاتین جدید (Inter، Manrope، DM Sans) با تنظیم مستقل در کنار قلم فارسی",
+      "- اعلان‌ها با تغییر زبان به همان زبان بازآرایی می‌شوند",
+      "- متن «تغییرات این نسخه» برای هر دو زبان در به‌روزرسانی"
+    ],
+    "changelog_en": [
+      "- English joins Persian as a full UI language; switch live from Settings or the welcome screen — no restart",
+      "- Layout and charts read left-to-right in English; numbers and the calculator keypad stay unchanged",
+      "- Latin digits, Jalali dates with English month names, and English amount-in-words",
+      "- English names for banks and the default categories; untouched categories localize in both languages",
+      "- Three new Latin fonts (Inter, Manrope, DM Sans) with their own setting alongside the Persian font",
+      "- Notifications are re-planned and re-titled in the new language after a switch",
+      "- \"What's new\" release notes are available in both languages"
     ],
     "android": {
       "arm64-v8a": {
         "urls": [
-          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.3.0/Hesabo-1.3.0-arm64-v8a.apk"
+          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.4.0/Hesabo-1.4.0-arm64-v8a.apk"
         ],
-        "sha256": "9052a2319a0e1ff2028a96d7cb7aa79616de49396d6f83227df609777a158fed",
-        "size": 40193037
+        "sha256": "be8e93181153cc49cfc0eb0026fd2cb88e4db18a4ae10ee1dd6a3085857beb41",
+        "size": 41295059
       },
       "armeabi-v7a": {
         "urls": [
-          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.3.0/Hesabo-1.3.0-armeabi-v7a.apk"
+          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.4.0/Hesabo-1.4.0-armeabi-v7a.apk"
         ],
-        "sha256": "a24aeee77affa4e2120a7894b2fdd91c1e44d4666910053cd1349ff8270b45ff",
-        "size": 38015529
+        "sha256": "9a1dfdf7c394d1c4eeeaa17a7dad1ea3c93807f9581861d142add65d6861bf3b",
+        "size": 39199471
       },
       "x86_64": {
         "urls": [
-          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.3.0/Hesabo-1.3.0-x86_64.apk"
+          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.4.0/Hesabo-1.4.0-x86_64.apk"
         ],
-        "sha256": "e298f1914c65dde7418cd50436deabf9e384c74d58d5ecc8483f7e775bdcb18f",
-        "size": 41693511
+        "sha256": "65e7c25d68efb604ac4dc438551dc695cb82c9f539cd1f828ff26ac64f751850",
+        "size": 42795533
       }
     },
     "windows": {
       "urls": [
-        "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.3.0/Hesabo-Setup-1.3.0.exe"
+        "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.4.0/Hesabo-Setup-1.4.0.exe"
       ],
-      "sha256": "26aefbd355120456c8b8e50daa900b33f92c6e1dcf17b858ef725a3edd2332ea",
-      "size": 20983513,
+      "sha256": "43f480305568f77e98429b9268e7fb1f9c30d29ff4094985f1d9c7998cc85834",
+      "size": 21583551,
       "silent_args": [
         "/VERYSILENT",
         "/SUPPRESSMSGBOXES",
@@ -49,5 +60,5 @@
     }
   },
   "min_supported_build": 0,
-  "signature": "GoMvx0GCPzywTyD3PMjhCtTzopOZh9uYRtvFWf8XpEG71o42dhnB8QMKdy8KYz563JCAAVfNXzrSdNTW4RZrCw=="
+  "signature": "MJTPaB3Vp2D2vklyaozfhjX1SZDV6EB55xxnjToL8rC4EI7DS0eEjtkoF87ADDenXTFDby5T5Q5g6HPgNMfBCw=="
 }
