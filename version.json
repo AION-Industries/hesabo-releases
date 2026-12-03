@@ -1,56 +1,58 @@
 {
   "schema": 1,
   "latest": {
-    "version": "1.4.0",
-    "build": 6,
-    "released": "2026-11-30T18:39:19Z",
+    "version": "1.5.0",
+    "build": 7,
+    "released": "2026-12-03T11:48:17Z",
     "changelog_fa": [
-      "- زبان انگلیسی در کنار فارسی؛ تغییر زبان از تنظیمات یا صفحه‌ی خوش‌آمدگویی، بدون ری‌استارت",
-      "- چیدمان و نمودارها در انگلیسی از چپ به راست می‌شوند؛ اعداد و صفحه‌کلید محاسبه مثل قبل",
-      "- ارقام، تاریخ شمسی با نام ماه‌های انگلیسی و «مبلغ به حروف» انگلیسی",
-      "- نام‌های انگلیسی بانک‌ها و دسته‌های پیش‌فرض؛ دسته‌های تغییرنکرده در هر زبان به‌روز نمایش داده می‌شوند",
-      "- سه قلم لاتین جدید (Inter، Manrope، DM Sans) با تنظیم مستقل در کنار قلم فارسی",
-      "- اعلان‌ها با تغییر زبان به همان زبان بازآرایی می‌شوند",
-      "- متن «تغییرات این نسخه» برای هر دو زبان در به‌روزرسانی"
+      "- انتخاب تقویم: شمسی یا میلادی، همراه با انتخاب شروع هفته (شنبه، یکشنبه، دوشنبه) در تنظیمات",
+      "- همه‌ی تاریخ‌ها، نمودارها، گزارش‌ها، بودجه‌ها، اهداف و تقویم فعالیت از تقویم فعال پیروی می‌کنند",
+      "- نام ماه‌ها و روزهای هفته در چهار حالت شمسی/میلادی و فارسی/انگلیسی نمایش داده می‌شوند",
+      "- بودجه‌ها برای هر تقویم جدا نگه داشته می‌شوند؛ اگر بودجه‌ی ماه جاری فقط در تقویم دیگر باشد، پیام راهنما با دکمه‌ی تغییر تقویم نشان داده می‌شود",
+      "- تکرار ماهانه و سالانه با تقویم فعال ساخته می‌شود؛ اقلام قدیمی بدون تغییر می‌مانند",
+      "- تاریخ پیامک بانکی همیشه شمسی تفسیر می‌شود، حتی وقتی برنامه میلادی است",
+      "- انتخاب تقویم و پیش‌نمایش تاریخ در صفحه‌ی خوش‌آمدگویی",
+      "- پشتیبان‌گیری نسخه‌ی ۱۰، سازگار با فایل‌های قدیمی"
     ],
     "changelog_en": [
-      "- English joins Persian as a full UI language; switch live from Settings or the welcome screen — no restart",
-      "- Layout and charts read left-to-right in English; numbers and the calculator keypad stay unchanged",
-      "- Latin digits, Jalali dates with English month names, and English amount-in-words",
-      "- English names for banks and the default categories; untouched categories localize in both languages",
-      "- Three new Latin fonts (Inter, Manrope, DM Sans) with their own setting alongside the Persian font",
-      "- Notifications are re-planned and re-titled in the new language after a switch",
-      "- \"What's new\" release notes are available in both languages"
+      "- Choose the calendar — Jalali or Gregorian — and the first day of the week (Saturday, Sunday, Monday) in Settings",
+      "- Every date, chart, report, budget, goal deadline and the activity calendar now follows the active calendar",
+      "- Month and weekday names render in all four combinations of Jalali/Gregorian and Persian/English",
+      "- Budgets are kept per calendar; when the current month only has budgets in the other calendar, a banner offers to switch",
+      "- New monthly and yearly repeats use the active calendar; existing items keep the calendar they were created with",
+      "- Bank SMS dates are always read as Jalali, even when the app displays Gregorian",
+      "- Calendar choice and a live date preview in onboarding Preferences",
+      "- Backup version 10, still readable from older backups"
     ],
     "android": {
       "arm64-v8a": {
         "urls": [
-          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.4.0/Hesabo-1.4.0-arm64-v8a.apk"
+          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.5.0/Hesabo-1.5.0-arm64-v8a.apk"
         ],
-        "sha256": "be8e93181153cc49cfc0eb0026fd2cb88e4db18a4ae10ee1dd6a3085857beb41",
-        "size": 41295059
+        "sha256": "b2e0b5d27e9e20a8b98d0af5fddbe5a1acfc06803e2620a3ca3923cf02d057ab",
+        "size": 41426131
       },
       "armeabi-v7a": {
         "urls": [
-          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.4.0/Hesabo-1.4.0-armeabi-v7a.apk"
+          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.5.0/Hesabo-1.5.0-armeabi-v7a.apk"
         ],
-        "sha256": "9a1dfdf7c394d1c4eeeaa17a7dad1ea3c93807f9581861d142add65d6861bf3b",
-        "size": 39199471
+        "sha256": "818e6eafeebe47fc0d4525e61391019a8e4ad37add8631f427ec0ec9cb4babf1",
+        "size": 39265007
       },
       "x86_64": {
         "urls": [
-          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.4.0/Hesabo-1.4.0-x86_64.apk"
+          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.5.0/Hesabo-1.5.0-x86_64.apk"
         ],
-        "sha256": "65e7c25d68efb604ac4dc438551dc695cb82c9f539cd1f828ff26ac64f751850",
-        "size": 42795533
+        "sha256": "bd17b421eaf8f2bedd3e16efc82c1381f60d7df74279667f84a055fefdc79356",
+        "size": 42861065
       }
     },
     "windows": {
       "urls": [
-        "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.4.0/Hesabo-Setup-1.4.0.exe"
+        "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.5.0/Hesabo-Setup-1.5.0.exe"
       ],
-      "sha256": "43f480305568f77e98429b9268e7fb1f9c30d29ff4094985f1d9c7998cc85834",
-      "size": 21583551,
+      "sha256": "f7f4e60ec93bf393443ff76dac103a4a9d3c3776e2806a495006611df90678b8",
+      "size": 21595033,
       "silent_args": [
         "/VERYSILENT",
         "/SUPPRESSMSGBOXES",
@@ -60,5 +62,5 @@
     }
   },
   "min_supported_build": 0,
-  "signature": "MJTPaB3Vp2D2vklyaozfhjX1SZDV6EB55xxnjToL8rC4EI7DS0eEjtkoF87ADDenXTFDby5T5Q5g6HPgNMfBCw=="
+  "signature": "DQT0V3HS/r2/S3wNBnooNzfFnPQ5FlRZWSYOX3VMh9VCwkRSBKfsHRyG907u/RquZ4Pu6qMw2yaAcJhtGY/bAA=="
 }
