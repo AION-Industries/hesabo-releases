@@ -1,58 +1,64 @@
 {
   "schema": 1,
   "latest": {
-    "version": "1.5.0",
-    "build": 7,
-    "released": "2026-12-03T11:48:17Z",
+    "version": "1.6.0",
+    "build": 8,
+    "released": "2026-12-05T14:02:24Z",
     "changelog_fa": [
-      "- انتخاب تقویم: شمسی یا میلادی، همراه با انتخاب شروع هفته (شنبه، یکشنبه، دوشنبه) در تنظیمات",
-      "- همه‌ی تاریخ‌ها، نمودارها، گزارش‌ها، بودجه‌ها، اهداف و تقویم فعالیت از تقویم فعال پیروی می‌کنند",
-      "- نام ماه‌ها و روزهای هفته در چهار حالت شمسی/میلادی و فارسی/انگلیسی نمایش داده می‌شوند",
-      "- بودجه‌ها برای هر تقویم جدا نگه داشته می‌شوند؛ اگر بودجه‌ی ماه جاری فقط در تقویم دیگر باشد، پیام راهنما با دکمه‌ی تغییر تقویم نشان داده می‌شود",
-      "- تکرار ماهانه و سالانه با تقویم فعال ساخته می‌شود؛ اقلام قدیمی بدون تغییر می‌مانند",
-      "- تاریخ پیامک بانکی همیشه شمسی تفسیر می‌شود، حتی وقتی برنامه میلادی است",
-      "- انتخاب تقویم و پیش‌نمایش تاریخ در صفحه‌ی خوش‌آمدگویی",
-      "- پشتیبان‌گیری نسخه‌ی ۱۰، سازگار با فایل‌های قدیمی"
+      "- خروجی اکسل (xlsx) و CSV از تنظیمات > داده‌ها، فهرست تراکنش‌ها (با همان فیلترهایی که اعمال کرده‌اید) و گزارش‌ها (ماه انتخاب‌شده)",
+      "- انتخاب بازه در تقویم فعال (این ماه، ماه گذشته، امسال، بازهٔ دلخواه یا همه)، حساب‌ها، تومان یا ریال و شیت‌های خروجی",
+      "- شیت‌ها: خلاصه، تراکنش‌ها، حساب‌ها، بودجه‌ها، اهداف، بدهی‌ها، پرداخت‌های زمان‌بندی‌شده و یادداشت‌ها (یادداشت‌ها به‌صورت پیش‌فرض خاموش است)",
+      "- فایل اکسل آراسته: سرستون چسبان، فیلتر، سلول تاریخ واقعی اکسل به‌همراه تاریخ متنی بر اساس تقویم فعال و چیدمان راست‌به‌چپ برای فارسی",
+      "- خروجی‌های بزرگ در پس‌زمینه با نمایش پیشرفت و امکان لغو ساخته می‌شوند؛ بالای ۱۰۰٬۰۰۰ ردیف برنامه به‌طور خودکار CSV را انتخاب می‌کند و پیش از شروع هشدار می‌دهد",
+      "- ذخیرهٔ فایل در محل دلخواه یا اشتراک‌گذاری آن با برنامه‌های دیگر",
+      "- درخواست پین یا بیومتریک پیش از ساخت فایل وقتی قفل برنامه روشن است",
+      "- دو ویجت صفحهٔ اصلی اندروید: ثبت سریع و نمای کلی",
+      "- حریم خصوصی ویجت: نمایش مبلغ‌ها به‌صورت پیش‌فرض خاموش است و «••••» نشان داده می‌شود؛ روشن‌کردن قفل برنامه هیچ مبلغی را نمایان نمی‌کند",
+      "- ویجت‌ها از زبان، تقویم، سبک ارقام و واحد پول فعال پیروی می‌کنند و می‌گویند آخرین به‌روزرسانی چه زمانی بوده است",
+      "- تنظیمات > ویجت‌ها: افزودن ویجت، کلید نمایش مبلغ‌ها و پیش‌نمایش زنده"
     ],
     "changelog_en": [
-      "- Choose the calendar — Jalali or Gregorian — and the first day of the week (Saturday, Sunday, Monday) in Settings",
-      "- Every date, chart, report, budget, goal deadline and the activity calendar now follows the active calendar",
-      "- Month and weekday names render in all four combinations of Jalali/Gregorian and Persian/English",
-      "- Budgets are kept per calendar; when the current month only has budgets in the other calendar, a banner offers to switch",
-      "- New monthly and yearly repeats use the active calendar; existing items keep the calendar they were created with",
-      "- Bank SMS dates are always read as Jalali, even when the app displays Gregorian",
-      "- Calendar choice and a live date preview in onboarding Preferences",
-      "- Backup version 10, still readable from older backups"
+      "- Excel (.xlsx) and CSV export from Settings > Data, the Transactions list (with the filters you already applied) and Reports (the month you selected)",
+      "- Pick the period in the active calendar (this month, last month, this year, a custom range or everything), the accounts, Toman or Rial, and which sheets to include",
+      "- Sheets: summary, transactions, accounts, budgets, goals, debts, scheduled payments and notes (notes are off by default)",
+      "- Styled workbook: frozen header row, filters, real Excel date cells plus a text date in the active calendar, right-to-left layout for Persian",
+      "- Big exports run in the background with progress and cancel; above 100,000 rows the app switches to CSV automatically and warns before starting",
+      "- Save the file where you want or share it with another app",
+      "- PIN or biometric check before a file is created when the app lock is on",
+      "- Two Android home-screen widgets: Quick add and Overview",
+      "- Widget privacy: amounts are off by default and show \"••••\"; turning on the app lock never reveals them",
+      "- Widgets follow your language, calendar, digit style and currency unit, and show how old the last update is",
+      "- Settings > Widgets: add a widget, the amounts toggle and a live preview"
     ],
     "android": {
       "arm64-v8a": {
         "urls": [
-          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.5.0/Hesabo-1.5.0-arm64-v8a.apk"
+          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.6.0/Hesabo-1.6.0-arm64-v8a.apk"
         ],
-        "sha256": "b2e0b5d27e9e20a8b98d0af5fddbe5a1acfc06803e2620a3ca3923cf02d057ab",
-        "size": 41426131
+        "sha256": "abddfb5a4daba9ebc1b678a1c8af16b074d755263d64f6e558956353948abb1c",
+        "size": 41842012
       },
       "armeabi-v7a": {
         "urls": [
-          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.5.0/Hesabo-1.5.0-armeabi-v7a.apk"
+          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.6.0/Hesabo-1.6.0-armeabi-v7a.apk"
         ],
-        "sha256": "818e6eafeebe47fc0d4525e61391019a8e4ad37add8631f427ec0ec9cb4babf1",
-        "size": 39265007
+        "sha256": "934cbc4a43aec2338fb87d484d59455f09000b152e79d66ee5cf6d496a2aa278",
+        "size": 39680888
       },
       "x86_64": {
         "urls": [
-          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.5.0/Hesabo-1.5.0-x86_64.apk"
+          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.6.0/Hesabo-1.6.0-x86_64.apk"
         ],
-        "sha256": "bd17b421eaf8f2bedd3e16efc82c1381f60d7df74279667f84a055fefdc79356",
-        "size": 42861065
+        "sha256": "eae43fd4bf86d90516dd18593c7d7304d2c2e1e2ddfe76ca61894f475d9f5abc",
+        "size": 43276946
       }
     },
     "windows": {
       "urls": [
-        "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.5.0/Hesabo-Setup-1.5.0.exe"
+        "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.6.0/Hesabo-Setup-1.6.0.exe"
       ],
-      "sha256": "f7f4e60ec93bf393443ff76dac103a4a9d3c3776e2806a495006611df90678b8",
-      "size": 21595033,
+      "sha256": "f2247498d82dc50f825648b8d13337a5b9bc29d8066891ff147e8e472c4b5688",
+      "size": 21706199,
       "silent_args": [
         "/VERYSILENT",
         "/SUPPRESSMSGBOXES",
@@ -62,5 +68,5 @@
     }
   },
   "min_supported_build": 0,
-  "signature": "DQT0V3HS/r2/S3wNBnooNzfFnPQ5FlRZWSYOX3VMh9VCwkRSBKfsHRyG907u/RquZ4Pu6qMw2yaAcJhtGY/bAA=="
+  "signature": "MArQlUgqdB+1NtnZrE21YFC2vyXD2xUGJ/Q96UdiUjI6wtrrXvMd9x8XMFBA7JFIW7bn3502L6q3NuLyT5KfCw=="
 }
