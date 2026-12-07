@@ -1,64 +1,68 @@
 {
   "schema": 1,
   "latest": {
-    "version": "1.6.0",
-    "build": 8,
-    "released": "2026-12-05T14:02:24Z",
+    "version": "1.7.0",
+    "build": 9,
+    "released": "2026-12-07T20:12:01Z",
     "changelog_fa": [
-      "- خروجی اکسل (xlsx) و CSV از تنظیمات > داده‌ها، فهرست تراکنش‌ها (با همان فیلترهایی که اعمال کرده‌اید) و گزارش‌ها (ماه انتخاب‌شده)",
-      "- انتخاب بازه در تقویم فعال (این ماه، ماه گذشته، امسال، بازهٔ دلخواه یا همه)، حساب‌ها، تومان یا ریال و شیت‌های خروجی",
-      "- شیت‌ها: خلاصه، تراکنش‌ها، حساب‌ها، بودجه‌ها، اهداف، بدهی‌ها، پرداخت‌های زمان‌بندی‌شده و یادداشت‌ها (یادداشت‌ها به‌صورت پیش‌فرض خاموش است)",
-      "- فایل اکسل آراسته: سرستون چسبان، فیلتر، سلول تاریخ واقعی اکسل به‌همراه تاریخ متنی بر اساس تقویم فعال و چیدمان راست‌به‌چپ برای فارسی",
-      "- خروجی‌های بزرگ در پس‌زمینه با نمایش پیشرفت و امکان لغو ساخته می‌شوند؛ بالای ۱۰۰٬۰۰۰ ردیف برنامه به‌طور خودکار CSV را انتخاب می‌کند و پیش از شروع هشدار می‌دهد",
-      "- ذخیرهٔ فایل در محل دلخواه یا اشتراک‌گذاری آن با برنامه‌های دیگر",
-      "- درخواست پین یا بیومتریک پیش از ساخت فایل وقتی قفل برنامه روشن است",
-      "- دو ویجت صفحهٔ اصلی اندروید: ثبت سریع و نمای کلی",
-      "- حریم خصوصی ویجت: نمایش مبلغ‌ها به‌صورت پیش‌فرض خاموش است و «••••» نشان داده می‌شود؛ روشن‌کردن قفل برنامه هیچ مبلغی را نمایان نمی‌کند",
-      "- ویجت‌ها از زبان، تقویم، سبک ارقام و واحد پول فعال پیروی می‌کنند و می‌گویند آخرین به‌روزرسانی چه زمانی بوده است",
-      "- تنظیمات > ویجت‌ها: افزودن ویجت، کلید نمایش مبلغ‌ها و پیش‌نمایش زنده"
+      "- تا سه دفترک مستقل روی هر دستگاه؛ هر دفترک داده‌های مالی خودش را در فایل جداگانه نگه می‌دارد",
+      "- تراشهٔ دفترک در خانه و پنجرهٔ جابه‌جایی؛ در ویندوز با Ctrl+L سریع جابه‌جا شوید",
+      "- تنظیمات > دفترک‌ها: ساخت، تغییر نام، انتخاب نماد و رنگ، تعیین دفترک پیش‌فرض، جابه‌جایی ترتیب و حذف با تایپ نام و پیشنهاد پشتیبان؛ آخرین دفترک محافظت می‌شود",
+      "- نمای کلی فقط‌خواندنی از همهٔ دفترک‌ها با تعداد حساب‌ها، تعداد تراکنش‌ها و موجودی",
+      "- نصب‌های قبلی در اولین اجرا خودکار منتقل می‌شوند: دادهٔ فعلی اولین دفترک با نام «شخصی» می‌شود و چیزی از دست نمی‌رود",
+      "- یادآورها همهٔ دفترک‌ها را پوشش می‌دهند، وقتی بیش از یک دفترک باشد نام دفترک را نشان می‌دهند و با لمس، همان دفترک باز می‌شود؛ یادآور روزانه همهٔ دفترک‌ها را می‌شمارد",
+      "- تقویم فعالیت، زنجیرهٔ روزها و برگهٔ روز همهٔ دفترک‌ها را با هم نشان می‌دهند و برگهٔ روز نوشته‌ها را بر اساس دفترک گروه‌بندی می‌کند",
+      "- یک فهرست مجاز پیامک برای کل دستگاه؛ هر پیام با شمارهٔ کارت یا حساب به دفترک درست هدایت می‌شود و انتخاب شما به یاد می‌ماند",
+      "- تنظیمات > ابزارک‌ها: انتخاب دفترکی که ابزارک‌های صفحهٔ خانه نشان می‌دهند (یا دنبال‌کردن دفترک فعال)",
+      "- خروجی گرفتن از یک دفترک یا همهٔ دفترک‌ها، و درون‌ریزی پشتیبان به‌عنوان یک دفترک تازه",
+      "- پشتیبان‌گیری از کل دستگاه در یک فایل و بازگردانی یک‌مرحله‌ای، یا جای‌گزینی فقط دفترک فعلی",
+      "- مهاجرت و بازگردانی ایمن‌تر: پیش از هر تغییری یک نسخهٔ ایمنی از app.db و همهٔ فایل‌های دفترک نگه داشته می‌شود",
+      "- رفع اشکال: نماد یادآورها در نسخهٔ انتشار اندروید دیگر حذف نمی‌شود و آیکون هسابو دوباره دیده می‌شود"
     ],
     "changelog_en": [
-      "- Excel (.xlsx) and CSV export from Settings > Data, the Transactions list (with the filters you already applied) and Reports (the month you selected)",
-      "- Pick the period in the active calendar (this month, last month, this year, a custom range or everything), the accounts, Toman or Rial, and which sheets to include",
-      "- Sheets: summary, transactions, accounts, budgets, goals, debts, scheduled payments and notes (notes are off by default)",
-      "- Styled workbook: frozen header row, filters, real Excel date cells plus a text date in the active calendar, right-to-left layout for Persian",
-      "- Big exports run in the background with progress and cancel; above 100,000 rows the app switches to CSV automatically and warns before starting",
-      "- Save the file where you want or share it with another app",
-      "- PIN or biometric check before a file is created when the app lock is on",
-      "- Two Android home-screen widgets: Quick add and Overview",
-      "- Widget privacy: amounts are off by default and show \"••••\"; turning on the app lock never reveals them",
-      "- Widgets follow your language, calendar, digit style and currency unit, and show how old the last update is",
-      "- Settings > Widgets: add a widget, the amounts toggle and a live preview"
+      "- Up to three separate ledgers per device, each with its own financial records in its own database file",
+      "- A ledger chip on Home and a switcher sheet; press Ctrl+L on Windows to switch quickly",
+      "- Settings > Ledgers: create, rename, pick an icon and colour, set the default, reorder, and delete with a typed name and an optional backup; the last ledger is protected",
+      "- A read-only overview of every ledger with account count, transaction count and balance",
+      "- Existing installs migrate automatically on first launch: the current data becomes the first ledger, «شخصی», with nothing lost",
+      "- Notifications cover every ledger, name the ledger when more than one exists, and tapping one switches to that ledger; the daily nudge counts every ledger",
+      "- The activity calendar, streaks and the day sheet combine all ledgers, and the day sheet groups entries by ledger",
+      "- One device-wide SMS allowlist; messages are routed to the right ledger by card or account number, and the app remembers your choice",
+      "- Settings > Widgets: choose which ledger the home-screen widgets show (or keep following the active ledger)",
+      "- Export one selected ledger or everything, and import a backup as a new ledger",
+      "- Back up the whole device in one file and restore it in one step, or replace only the current ledger",
+      "- Safer migrations and restores: a safety copy of app.db and every ledger database is kept before anything changes",
+      "- Fix: notification icons now survive release builds on Android, so reminders show the Hesabo icon again"
     ],
     "android": {
       "arm64-v8a": {
         "urls": [
-          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.6.0/Hesabo-1.6.0-arm64-v8a.apk"
+          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.7.0/Hesabo-1.7.0-arm64-v8a.apk"
         ],
-        "sha256": "abddfb5a4daba9ebc1b678a1c8af16b074d755263d64f6e558956353948abb1c",
-        "size": 41842012
+        "sha256": "c5fdee8cc20c1ba1b5e6f560d9478ac13a9340846b158e9b660dfe05323a95bf",
+        "size": 42186576
       },
       "armeabi-v7a": {
         "urls": [
-          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.6.0/Hesabo-1.6.0-armeabi-v7a.apk"
+          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.7.0/Hesabo-1.7.0-armeabi-v7a.apk"
         ],
-        "sha256": "934cbc4a43aec2338fb87d484d59455f09000b152e79d66ee5cf6d496a2aa278",
-        "size": 39680888
+        "sha256": "8f58a9b1da50e8d3fbf3925ec7a8ed337598f6355d769110e2c41c147b0199d5",
+        "size": 40025452
       },
       "x86_64": {
         "urls": [
-          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.6.0/Hesabo-1.6.0-x86_64.apk"
+          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.7.0/Hesabo-1.7.0-x86_64.apk"
         ],
-        "sha256": "eae43fd4bf86d90516dd18593c7d7304d2c2e1e2ddfe76ca61894f475d9f5abc",
-        "size": 43276946
+        "sha256": "8cba31195dd24dd06dbac495b35bcfc9022fd146615a8aa020561f294eab5fa9",
+        "size": 43621510
       }
     },
     "windows": {
       "urls": [
-        "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.6.0/Hesabo-Setup-1.6.0.exe"
+        "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.7.0/Hesabo-Setup-1.7.0.exe"
       ],
-      "sha256": "f2247498d82dc50f825648b8d13337a5b9bc29d8066891ff147e8e472c4b5688",
-      "size": 21706199,
+      "sha256": "ffc327988c02dc314866d98aa017d1698cd4ed972c7fefce3770c5fea03989c1",
+      "size": 21789762,
       "silent_args": [
         "/VERYSILENT",
         "/SUPPRESSMSGBOXES",
@@ -68,5 +72,5 @@
     }
   },
   "min_supported_build": 0,
-  "signature": "MArQlUgqdB+1NtnZrE21YFC2vyXD2xUGJ/Q96UdiUjI6wtrrXvMd9x8XMFBA7JFIW7bn3502L6q3NuLyT5KfCw=="
+  "signature": "q4TT49AVz93dIkHFzRkppMfZD22YHWgT7tXGfHd0AdfpUtsd93zX7dFLs0tHRg5kTIl+hqwtLhnOx3D9g1ndAg=="
 }
