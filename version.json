@@ -1,68 +1,66 @@
 {
   "schema": 1,
   "latest": {
-    "version": "1.7.0",
-    "build": 9,
-    "released": "2026-12-07T20:12:01Z",
+    "version": "1.8.0",
+    "build": 10,
+    "released": "2026-12-09T21:03:33Z",
     "changelog_fa": [
-      "- تا سه دفترک مستقل روی هر دستگاه؛ هر دفترک داده‌های مالی خودش را در فایل جداگانه نگه می‌دارد",
-      "- تراشهٔ دفترک در خانه و پنجرهٔ جابه‌جایی؛ در ویندوز با Ctrl+L سریع جابه‌جا شوید",
-      "- تنظیمات > دفترک‌ها: ساخت، تغییر نام، انتخاب نماد و رنگ، تعیین دفترک پیش‌فرض، جابه‌جایی ترتیب و حذف با تایپ نام و پیشنهاد پشتیبان؛ آخرین دفترک محافظت می‌شود",
-      "- نمای کلی فقط‌خواندنی از همهٔ دفترک‌ها با تعداد حساب‌ها، تعداد تراکنش‌ها و موجودی",
-      "- نصب‌های قبلی در اولین اجرا خودکار منتقل می‌شوند: دادهٔ فعلی اولین دفترک با نام «شخصی» می‌شود و چیزی از دست نمی‌رود",
-      "- یادآورها همهٔ دفترک‌ها را پوشش می‌دهند، وقتی بیش از یک دفترک باشد نام دفترک را نشان می‌دهند و با لمس، همان دفترک باز می‌شود؛ یادآور روزانه همهٔ دفترک‌ها را می‌شمارد",
-      "- تقویم فعالیت، زنجیرهٔ روزها و برگهٔ روز همهٔ دفترک‌ها را با هم نشان می‌دهند و برگهٔ روز نوشته‌ها را بر اساس دفترک گروه‌بندی می‌کند",
-      "- یک فهرست مجاز پیامک برای کل دستگاه؛ هر پیام با شمارهٔ کارت یا حساب به دفترک درست هدایت می‌شود و انتخاب شما به یاد می‌ماند",
-      "- تنظیمات > ابزارک‌ها: انتخاب دفترکی که ابزارک‌های صفحهٔ خانه نشان می‌دهند (یا دنبال‌کردن دفترک فعال)",
-      "- خروجی گرفتن از یک دفترک یا همهٔ دفترک‌ها، و درون‌ریزی پشتیبان به‌عنوان یک دفترک تازه",
-      "- پشتیبان‌گیری از کل دستگاه در یک فایل و بازگردانی یک‌مرحله‌ای، یا جای‌گزینی فقط دفترک فعلی",
-      "- مهاجرت و بازگردانی ایمن‌تر: پیش از هر تغییری یک نسخهٔ ایمنی از app.db و همهٔ فایل‌های دفترک نگه داشته می‌شود",
+      "- هم‌رسانی خانوادگی بدون سرور: یک‌بار حضوری با کد QR یا کد متنی پیوند بزنید و بعد تراکنش‌ها را با هر پیام‌رسانی که دارید بفرستید",
+      "- فرستادن تراکنش‌های انتخاب‌شده یا همهٔ تراکنش‌های بعد از آخرین ارسال؛ هر بسته یک فایل رمزگذاری‌شدهٔ `.hesabo` است که فقط فرد پیوندشده می‌تواند باز کند",
+      "- ورودی‌های دریافتی به صندوق بازبینی می‌رسند: پذیرفتن، رد کردن و پذیرفتن همه؛ ردیف‌های پذیرفته‌شده «افزوده‌شده توسط» آن عضو خانواده را نشان می‌دهند",
+      "- فرستادن نسخهٔ فقط‌خواندنی از یک دفترک (نمای کلی یا همه‌چیز)؛ گیرنده یک کپی قفل‌شدهٔ مستقل می‌گیرد که هرگز قابل ویرایش نیست",
+      "- نسخهٔ تازه‌تر از همان دفترک پس از تأیید جای نسخهٔ قبلی را می‌گیرد؛ نسخهٔ قدیمی‌تر یا مساوی رد می‌شود",
+      "- تنظیمات > هم‌رسانی خانوادگی: افراد پیوندشده، آخرین ارسال/دریافت، دفترک دریافت اختیاری، لغو پیوند با تأیید، و درون‌ریزی از فایل یا متن",
+      "- اندروید فایل‌های `.hesabo` را از منوی اشتراک و برنامه‌های دیگر باز می‌کند؛ ویندوز پیوند فایل اضافه می‌کند و اجرای دوم را به برنامهٔ در حال اجرا می‌فرستد",
+      "- اسکن QR کاملاً روی دستگاه با موتور متن‌باز ZXing انجام می‌شود: بدون سرویس‌های گوگل، بدون تله‌متری و بدون مجوز اضافه؛ دوربین فقط هنگام باز بودن اسکنر استفاده می‌شود و اگر رد شود، مسیر کد متنی در دسترس می‌ماند",
+      "- پشتیبان‌ها حالا نویسندهٔ خانوادگی، صندوق بازبینی و دفترک‌های نسخه‌ای فقط‌خواندنی را دارند، اما هرگز رمز پیوندها را ندارند؛ بعد از بازگردانی باید پیوندها دوباره برقرار شوند",
+      "- دفترک‌های نسخه‌ای آشکارا فقط‌خواندنی‌اند: تراشهٔ دفترک قفل نشان می‌دهد، افزودن سریع غیرفعال است و تقویم فعالیت می‌گوید نسخه چند روز قدمت دارد",
+      "- اعتبارسنجی بسته‌ها فایل‌های دست‌کاری‌شده، با کلید اشتباه، لغوشده، تکراری و بیش‌ازحد بزرگ را با پیام روشن رد می‌کند و برای نسخهٔ ناشناخته از شما می‌خواهد برنامه را به‌روز کنید",
       "- رفع اشکال: نماد یادآورها در نسخهٔ انتشار اندروید دیگر حذف نمی‌شود و آیکون هسابو دوباره دیده می‌شود"
     ],
     "changelog_en": [
-      "- Up to three separate ledgers per device, each with its own financial records in its own database file",
-      "- A ledger chip on Home and a switcher sheet; press Ctrl+L on Windows to switch quickly",
-      "- Settings > Ledgers: create, rename, pick an icon and colour, set the default, reorder, and delete with a typed name and an optional backup; the last ledger is protected",
-      "- A read-only overview of every ledger with account count, transaction count and balance",
-      "- Existing installs migrate automatically on first launch: the current data becomes the first ledger, «شخصی», with nothing lost",
-      "- Notifications cover every ledger, name the ledger when more than one exists, and tapping one switches to that ledger; the daily nudge counts every ledger",
-      "- The activity calendar, streaks and the day sheet combine all ledgers, and the day sheet groups entries by ledger",
-      "- One device-wide SMS allowlist; messages are routed to the right ledger by card or account number, and the app remembers your choice",
-      "- Settings > Widgets: choose which ledger the home-screen widgets show (or keep following the active ledger)",
-      "- Export one selected ledger or everything, and import a backup as a new ledger",
-      "- Back up the whole device in one file and restore it in one step, or replace only the current ledger",
-      "- Safer migrations and restores: a safety copy of app.db and every ledger database is kept before anything changes",
+      "- Family sharing without a server: pair once in person with a QR code or a text code, then send records through any messenger you already use",
+      "- Send selected transactions or everything since the last send; each packet is an encrypted `.hesabo` file that only the paired person can open",
+      "- Incoming entries land in a review inbox with Accept, Dismiss and Accept all; accepted rows show «added by» the family member",
+      "- Send a read-only snapshot of a ledger (overview or everything); the receiver gets its own locked copy that can never be edited",
+      "- A newer snapshot of the same ledger replaces the old copy after confirmation; an older or equal one is refused",
+      "- Settings > Family sharing: linked people, last sent/received, optional receive ledger, revoke with confirmation, and import from file or pasted text",
+      "- Android opens `.hesabo` files from the share sheet and other apps; Windows adds a file association and forwards a second launch to the running app",
+      "- QR scanning runs fully on-device with the open-source ZXing engine: no Google services, no telemetry and no extra permissions, and the camera is used only while the scanner is open; denying it leaves the text-code path available",
+      "- Backups now include family authors, the review inbox and read-only snapshot ledgers, but never link secrets; after a restore, links must be paired again",
+      "- Snapshot ledgers are visibly read-only: the ledger chip shows a lock, Quick Add is disabled, and the activity calendar says how old the copy is",
+      "- Packet validation rejects tampered, wrong-key, revoked, replayed and oversized files with clear messages, and asks you to update the app for an unknown packet version",
       "- Fix: notification icons now survive release builds on Android, so reminders show the Hesabo icon again"
     ],
     "android": {
       "arm64-v8a": {
         "urls": [
-          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.7.0/Hesabo-1.7.0-arm64-v8a.apk"
+          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.8.0/Hesabo-1.8.0-arm64-v8a.apk"
         ],
-        "sha256": "c5fdee8cc20c1ba1b5e6f560d9478ac13a9340846b158e9b660dfe05323a95bf",
-        "size": 42186576
+        "sha256": "fc93730cde7fdd765a080150e155a8d7e18575a104f0b5894c9b542e3b46041b",
+        "size": 45459755
       },
       "armeabi-v7a": {
         "urls": [
-          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.7.0/Hesabo-1.7.0-armeabi-v7a.apk"
+          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.8.0/Hesabo-1.8.0-armeabi-v7a.apk"
         ],
-        "sha256": "8f58a9b1da50e8d3fbf3925ec7a8ed337598f6355d769110e2c41c147b0199d5",
-        "size": 40025452
+        "sha256": "697560bf319e3b2cdb0d5b04709b2616bf5ee5317e82c7f3942fdf00ffb465e3",
+        "size": 43312033
       },
       "x86_64": {
         "urls": [
-          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.7.0/Hesabo-1.7.0-x86_64.apk"
+          "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.8.0/Hesabo-1.8.0-x86_64.apk"
         ],
-        "sha256": "8cba31195dd24dd06dbac495b35bcfc9022fd146615a8aa020561f294eab5fa9",
-        "size": 43621510
+        "sha256": "65940867817b96dc92642e79b2b5c87450f0cc1dbd3f63062ca0b822a89fabe1",
+        "size": 47147296
       }
     },
     "windows": {
       "urls": [
-        "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.7.0/Hesabo-Setup-1.7.0.exe"
+        "https://github.com/AION-Industries/hesabo-releases/releases/download/v1.8.0/Hesabo-Setup-1.8.0.exe"
       ],
-      "sha256": "ffc327988c02dc314866d98aa017d1698cd4ed972c7fefce3770c5fea03989c1",
-      "size": 21789762,
+      "sha256": "74d1db2727804894e45bcdee036b6636f287564f6f005dcb540686df741b6b1f",
+      "size": 22630880,
       "silent_args": [
         "/VERYSILENT",
         "/SUPPRESSMSGBOXES",
@@ -72,5 +70,5 @@
     }
   },
   "min_supported_build": 0,
-  "signature": "q4TT49AVz93dIkHFzRkppMfZD22YHWgT7tXGfHd0AdfpUtsd93zX7dFLs0tHRg5kTIl+hqwtLhnOx3D9g1ndAg=="
+  "signature": "YFpAg/DCNIhs2yf/RuIf/5Kel+HV09O3hdGlAx+iqKZblGd2jjPhZU4o0uIIKyKNIVseLNBPY3O0qzcx0xYHCg=="
 }
