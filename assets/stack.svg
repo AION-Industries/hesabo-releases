@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="60" viewBox="0 0 1000 60" role="img" aria-label="Technology stack"><title>Technology stack</title><defs>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}
+.l{font-size:9px;letter-spacing:1.8px;fill:#9d8a67}
+.s{font-size:8.5px;letter-spacing:1.4px;fill:#9d8a67}
+.t{fill:#f6ecd8}
+.b{font-weight:700}
+.in{animation:fadein .9s ease-out both}
+@keyframes fadein{from{opacity:0}}
+.rise{animation:slide 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes slide{from{opacity:0;transform:translateY(8px)}}
+.bar{transform-box:fill-box;transform-origin:0 50%;animation:grow 1.4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){.in,.rise,.bar{animation:none!important}}
+</style>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" opacity=".04"/></pattern>
+<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f5b942"/><stop offset="1" stop-color="#ff7a3d"/></linearGradient>
+<linearGradient id="sg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f5b942" stop-opacity="0"/><stop offset=".5" stop-color="#f5b942"/><stop offset="1" stop-color="#f5b942" stop-opacity="0"/></linearGradient>
+</defs><rect x=".5" y=".5" width="999" height="59" rx="6" fill="#0e0a05" stroke="#40300f"/><rect x="1" y="1" width="998" height="58" rx="6" fill="url(#scan)"/><rect x="16" y="16" width="76" height="28" rx="3" fill="#150f07" stroke="#f5b942"/><text x="54" y="34" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="2" fill="#f5b942">STACK</text><text x="116" y="36" font-size="12.5" letter-spacing="2" fill="#f6ecd8">FLUTTER  ·  SQLITE  ·  INNO SETUP  ·  ED25519  ·  JALALI/GREGORIAN</text></svg>

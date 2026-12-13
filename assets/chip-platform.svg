@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="261" height="30" viewBox="0 0 261 30" role="img" aria-label="PLATFORM ANDROID + WIN"><title>PLATFORM ANDROID + WIN</title><defs>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}
+.l{font-size:9px;letter-spacing:1.8px;fill:#9d8a67}
+.s{font-size:8.5px;letter-spacing:1.4px;fill:#9d8a67}
+.t{fill:#f6ecd8}
+.b{font-weight:700}
+.in{animation:fadein .9s ease-out both}
+@keyframes fadein{from{opacity:0}}
+.rise{animation:slide 1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes slide{from{opacity:0;transform:translateY(8px)}}
+.bar{transform-box:fill-box;transform-origin:0 50%;animation:grow 1.4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){.in,.rise,.bar{animation:none!important}}
+</style>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" opacity=".04"/></pattern>
+<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f5b942"/><stop offset="1" stop-color="#ff7a3d"/></linearGradient>
+<linearGradient id="sg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f5b942" stop-opacity="0"/><stop offset=".5" stop-color="#f5b942"/><stop offset="1" stop-color="#f5b942" stop-opacity="0"/></linearGradient>
+</defs><rect x=".5" y=".5" width="104" height="29" rx="3" fill="#150f07" stroke="#40300f"/><rect x="104.5" y=".5" width="156" height="29" rx="3" fill="#f5b942"/><text x="52.0" y="19" text-anchor="middle" font-size="10" letter-spacing="2.4" fill="#9d8a67">PLATFORM</text><text x="182.0" y="19" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="2.4" fill="#080604">ANDROID + WIN</text></svg>
