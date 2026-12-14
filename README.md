@@ -37,6 +37,14 @@ CHANNEL  ::  Signed releases via the in-app updater
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="33%" valign="top"><img src="assets/shot-01-home.svg" alt="Hesabo home screen: budgets, goals and debts" width="100%"></td>
+<td width="33%" valign="top"><img src="assets/shot-02-fast.svg" alt="Hesabo quick-entry screen" width="100%"></td>
+<td width="33%" valign="top"><img src="assets/shot-03-more.svg" alt="Hesabo more menu: data manager, settings and tools" width="100%"></td>
+</tr>
+</table>
+
 <img src="assets/stack.svg" alt="Stack" width="100%">
 
 <img src="assets/sec-03-get-it.svg" alt="03 GET IT" width="100%">
